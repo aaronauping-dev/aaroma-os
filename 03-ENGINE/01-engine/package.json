@@ -1,0 +1,57 @@
+{
+  "name": "second-brain",
+  "version": "1.0.0",
+  "description": "Aaron's Personal Operating System - Health Coach + Mentor + Memory Keeper",
+  "type": "module",
+  "main": "second-brain.js",
+  "bin": {
+    "second-brain": "second-brain.js"
+  },
+  "scripts": {
+    "local-agent": "node local-agent.js",
+    "chat": "node second-brain.js chat",
+    "mantras": "node second-brain.js mantras",
+    "inbox:preview": "node notion-inbox-worker.js",
+    "inbox:process": "node notion-inbox-worker.js --process",
+    "inbox:notify": "node notion-inbox-worker.js --process --notify",
+    "inbox:watch": "node inbox-watch.js",
+    "hygiene": "node local-hygiene.js",
+    "hygiene:ai": "node local-hygiene.js --ai",
+    "agent:log": "node log-agent-activity.js",
+    "status": "node system-status.js",
+    "marvin:restart": "node restart-marvin.js",
+    "marvin:test": "node marvin-test-protocol.js",
+    "marvin:test:write": "node marvin-test-protocol.js --write-test",
+    "tasks:organize": "node organize-task-clusters.js",
+    "tasks": "node tasks-overview.js",
+    "tasks:kanban": "node organize-task-clusters.js && node build-task-kanban.js && node build-project-board.js",
+    "projects:board": "node build-project-board.js",
+    "tasks:push": "node tasks-push.js",
+    "push:projects": "node projects-push.js",
+    "today": "node today-overview.js",
+    "travel-kit": "node build-travel-kit.js",
+    "reminders:list": "node reminder-push.js --list",
+    "push:day-type": "node reminder-push.js --name=day_type",
+    "push:one-thing": "node reminder-push.js --name=one_thing",
+    "push:movement": "node reminder-push.js --name=movement",
+    "push:editing": "node reminder-push.js --name=editing_hour",
+    "push:evening-capture": "node reminder-push.js --name=evening_capture",
+    "push:wind-down": "node reminder-push.js --name=wind_down",
+    "notifications": "node notifications.js notify: list",
+    "notifications:menu": "node notification-menu.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.27.0",
+    "@google-cloud/speech": "^6.7.1",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "node-fetch": "^2.7.0",
+    "node-telegram-bot-api": "^0.67.0",
+    "nodemailer": "^6.9.13"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "author": "Aaron",
+  "license": "MIT"
+}

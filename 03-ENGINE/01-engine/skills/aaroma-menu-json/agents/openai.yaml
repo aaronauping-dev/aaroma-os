@@ -1,0 +1,4 @@
+interface:
+  display_name: "Aaroma Menu JSON"
+  short_description: "Turn Aaroma menu notes into importable JSON"
+  default_prompt: "Use $aaroma-menu-json to turn this Aaroma dinner or menu note into public menu JSON."

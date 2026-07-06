@@ -1,0 +1,30 @@
+{
+  "conversation": {
+    "role": "string",
+    "text": "string",
+    "timestamp": "string"
+  },
+  "healthLog": {
+    "sleepHours": "array",
+    "yoga": "array",
+    "coldPlunge": "array",
+    "strength": "array",
+    "mood": "array"
+  },
+  "accountability": {
+    "entries": "array",
+    "totalPoints": "number"
+  },
+  "profile": {
+    "identity": "string",
+    "backstory": "string",
+    "currentState": "string",
+    "insights": "string"
+  },
+  "backup": {
+    "lastBackup": "string",
+    "fileCount": "number",
+    "totalSize": "number",
+    "formattedSize": "string"
+  }
+}

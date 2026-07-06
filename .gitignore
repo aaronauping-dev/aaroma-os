@@ -1,0 +1,34 @@
+# === Geheimen — NOOIT committen ===
+.env
+*.env
+**/.env
+**/credentials/
+**/02-credentials/
+**/PRIVATE/
+*.key
+*.pem
+*-service-account*.json
+
+# === Persoonlijke data (blijft in de privé Aaron-System map) ===
+01-DATA/
+01-aaron/
+02-Aaroma/
+06-money/
+00-inbox/
+**/data/
+**/02-backup/
+**/03-archive/
+
+# === Rommel ===
+node_modules/
+*.log
+*.tar.gz
+.DS_Store
+.obsidian/
+.claude/
+
+# === Runtime junk ===
+*.pid
+**/logs/
+**/.locks/
+tmp/

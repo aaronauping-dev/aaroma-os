@@ -1,0 +1,20 @@
+# Credentials (NEVER commit)
+02-credentials/.env
+.env
+.env.local
+
+# Node
+node_modules/
+npm-debug.log
+package-lock.json
+
+# System
+.DS_Store
+*.swp
+*.swo
+
+# Archives
+03-archive/
+
+# Local dev
+.claude/settings.local.json
